@@ -6,19 +6,16 @@
 
 As tarefas de recrutamento foram feitas de modo  a garantir  que **tu** tenhas o conhecimento mínimo sobre motores eléctricos. O *objectivo*  deste recrutamento será preparar-te para continuares o projecto dos motores, independente da tua posição na equipa,  e para tal, será necessário uma **total dedicação** em todo o trabalho. Além daquilo que irás *relembrar ou aprender* com as tarefas, tens que ser autodidacta, o Ronaldo do Google e mestre das bobinagem. 
 
-Se achas que não consegues dedicar  (pelo menos) **25 horas** semanais à equipa , não vale a pena começares a fazer as tarefas.  
+Se achas que não consegues dedicar  (pelo menos) **15 horas** semanais à equipa , não vale a pena começares a fazer as tarefas.  
 
 Para começar, tens que
 
  
 
- 1.  Criar uma conta no [Mendeley](https://www.mendeley.com) e enviar o mail usado para o responsável do repositório de  : `bruncocfigueiredo@tecnico.ulisboa.pt` 
- 2. Criar uma conta no [Trello](https://trello.com/invite/b/lAh6mPDe/848bf086830757d639cc8081eef50378/fst-emotor) 
- 3. Criar uma conta no [Slack](https://slack.com/signin )
- 4. Criar conta no Overleaf [Overleaf](https://www.overleaf.com)
- 5. 
-
-
+ 1.  Criar uma conta no [Mendeley](https://www.mendeley.com) e enviar o mail usado para o responsável do repositório de  : `bruncocfigueiredo@tecnico.ulisboa.pt` - Repositório com referências e literatura.
+ 2. Criar uma conta no [Trello](https://trello.com/invite/b/lAh6mPDe/848bf086830757d639cc8081eef50378/fst-emotor) - Project management
+ 3. Criar uma conta no [Slack](https://slack.com/signin ) - Team chat
+ 4. Criar conta no Overleaf [Overleaf](https://www.overleaf.com)- Online Latex 
 
 
 
