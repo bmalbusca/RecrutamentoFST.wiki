@@ -22,22 +22,11 @@ Para começar, tens que
 Tarefa
 -------------
 
-StackEdit stores your documents in your browser, which means all your documents are automatically saved locally and are accessible **offline!**
+Faça uma apresentação que explique o funcionamento básico de um motor eléctrico, bem como os elementos essenciais que o constituem. Identifique os diferentes tipos de motores eléctricos existentes, as diferenças entre eles, os tipos de aplicação e as vantagens/desvantagens de cada tipo de motor.
 
 > **Note:**
-
-> - StackEdit is accessible offline after the application has been loaded for the first time.
-> - Your local documents are not shared between different browsers or computers.
-> - Clearing your browser's data may **delete all your local documents!** Make sure your documents are synchronized with **Google Drive** or **Dropbox** (check out the [<i class="icon-refresh"></i> Synchronization](#synchronization) section).
-
-#### <i class="icon-file"></i> Create a document
-
-The document panel is accessible using the <i class="icon-folder-open"></i> button in the navigation bar. You can create a new document by clicking <i class="icon-file"></i> **New document** in the document panel.
-
-#### <i class="icon-folder-open"></i> Switch to another document
-
-
-
-> **Tip:** Check out the [<i class="icon-upload"></i> Publish a document](#publish-a-document) section for a description of the different output formats.
-
+> - Podes fazer a apresentação com o [revealjs](https://revealjs.com/#/), [webslides](https://webslides.tv/#slide=1) ou outra plataforma do tipo Powerpoint ( *porém tens que reduzir ao máximo o tamanho da tua apresentação* [ver aqui](https://business.tutsplus.com/tutorials/how-to-reduce-your-powerpoint-ppt-file-size-way-down--cms-28709) ).
+> - Vais ter que submeter a tua apresentação neste repositório [ver tutorial](https://github.com/bmalbusca/RecrutamentoFST).
+> - A tua apresentação deve expliciar as diferenças físicas entre os tipos de motores e os tipos de aplicação em que se inserem.
+> - **Atenção** , dentro de cada tipo de motor, tens diferentes subtipos.
 
