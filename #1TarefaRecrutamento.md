@@ -25,7 +25,7 @@ Tarefa
 Faça uma apresentação que explique o funcionamento básico de um motor eléctrico, bem como os elementos essenciais que o constituem. Identifique os diferentes tipos de motores eléctricos existentes, as diferenças entre eles, os tipos de aplicação e as vantagens/desvantagens de cada tipo de motor.
 
 > **Note:**
-> - Podes fazer a apresentação com o [revealjs](https://revealjs.com/#/), [webslides](https://webslides.tv/#slide=1) ou outra plataforma do tipo Powerpoint ( *porém tens que reduzir ao máximo o tamanho da tua apresentação* [ver aqui](https://business.tutsplus.com/tutorials/how-to-reduce-your-powerpoint-ppt-file-size-way-down--cms-28709) ).
+> - Podes fazer a apresentação com o [revealjs](https://revealjs.com/#/), [webslides](https://webslides.tv/#slide=1) ou outra plataforma do tipo Powerpoint ( *porém tens que reduzir ao máximo o tamanho da tua apresentação* [ver aqui](https://business.tutsplus.com/tutorials/how-to-reduce-your-powerpoint-ppt-file-size-way-down--cms-28709)).
 > - Vais ter que submeter a tua apresentação neste repositório [ver tutorial](https://github.com/bmalbusca/RecrutamentoFST).
 > - A tua apresentação deve expliciar as diferenças físicas entre os tipos de motores e os tipos de aplicação em que se inserem.
 > - **Atenção** , dentro de cada tipo de motor, tens diferentes subtipos.
