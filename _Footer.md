@@ -1,1 +1,1 @@
-Bruno Figueiredo  [Website](http://fst.tecnico.ulisboa.pt)
+Bruno Figueiredo  - Head of eMotors Development 
