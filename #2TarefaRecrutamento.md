@@ -22,8 +22,8 @@ As tarefas requerem algum estudo! São extremamente difíceis para quem está ve
 
 Abordar o tema de campo magnético variável e o conveito de gerador de corrente alternada.
 
-2ª Tarefa de Recrutamento
-===================
+## Tarefa
+
 
 
 
