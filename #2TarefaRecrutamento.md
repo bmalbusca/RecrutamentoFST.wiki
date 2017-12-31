@@ -35,7 +35,7 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
 **_3 )_ Sabendo que a diferença de potencial medida pelo voltímetro é 5 uV, calcule o valor de **B0** .**
 
-Utilizou-se a mesma espira, porém modificou-se forma da mesma. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina de raio *r* , comprimento L >> *r* e denisdade de espiras *n*.
+Utilizou-se a mesma espira, porém modificou-se forma da mesma. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjuto de espiras) de raio *r* , comprimento L >> *r* e denisdade de espiras *n*.
 
 
 
