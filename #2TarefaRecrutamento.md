@@ -24,7 +24,7 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
 ## Tarefa
 
-- [ ] Para medir um campo magnético exitente numa área cuja secção é um quadrado de lado *l*, colocou-se uma espira quadrada em seu redor de lado *l*.Todos os lados da espira tem a mesma resitência e o campo magnético teve uma variação temporal
+- [ ] Para medir um campo magnético exitente numa área cuja secção é um quadrado de lado *l*, colocou-se uma espira quadrada em seu redor de lado *l*. Todos os lados da espira tem a mesma resitência e o campo magnético teve uma variação temporal expressa por  **B** = **B0** _t_ . 
 
 
 
