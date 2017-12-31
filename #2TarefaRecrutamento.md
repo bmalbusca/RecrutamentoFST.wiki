@@ -8,13 +8,14 @@
  
 As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te aquilo, que necessitas para compreender uma máquina eléctrica. Estas estarão divididas na seguinte ordem :
 
-1. Campos magnéticos e fenómeno de indução. 
-2. Sistema trifásico sinusoidal
-3. Sistema equivalente de Motor Assíncrono  e Transformador.
-4. Sistema equivalente de Motor Síncrono.
-5. Bobinagem e caracterização da máquina.
+- [ ]  1. Campos magnéticos variáveis e fenómeno de indução.
+2. Circuitos Magnéticos e geometrias.  
+3. Sistema trifásico sinusoidal.
+4. Sistema equivalente de Motor Assíncrono  e Transformador.
+5. Sistema equivalente de Motor Síncrono.
+6. Bobinagem e caracterização da máquina.
 
-
+As tarefas requerem algum estudo! São extremamente dificeis para quem está ver pela priemira vez!
 
 
 ### Objectivo 
@@ -24,14 +25,6 @@ Abordar o tema de campo magnético variável e o conveito de gerador de corrente
 
 
 
-
-
-
-```sh
-$ cd dillinger
-$ npm install -d
-$ node app
-```
 
 
 
