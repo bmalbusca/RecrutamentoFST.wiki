@@ -3,10 +3,10 @@
 ### Intro
 
 
-**Parabéns, por teres concluído a primeira tarefa de recrutamento!**
+**Parabéns, por teres concluído a primeira tarefa de recrutamento!** 🥇 
 
  
-As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te aquilo que necessitas para compreender uma máquina eléctrica.
+As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te aquilo que necessitas para compreender uma máquina eléctrica. Estarão divididas em :
 
 
 
