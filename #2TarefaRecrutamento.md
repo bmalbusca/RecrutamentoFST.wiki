@@ -20,7 +20,7 @@ As tarefas requerem algum estudo! São extremamente difíceis para quem está ve
 
 ### Objectivo 
 
-Abordar o tema de campo magnético variável e o conveito de gerador de corrente alternada.
+Abordar o tema de campo magnético variável e o conceito de gerador de corrente alternada.
 
 ## Tarefa
 
