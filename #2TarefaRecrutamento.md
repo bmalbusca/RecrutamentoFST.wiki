@@ -27,7 +27,7 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 - [ ] Para medir um campo magnético exitente numa área cuja secção é um quadrado de lado *l*, colocou-se uma espira quadrada em seu redor de lado *l*. Para tal, mediu-se a tensão aos terminais da espira. Todos os lados da espira tem a mesma resitência e o campo magnético teve uma variação temporal expressa por  **B** = **B0** _t_ . 
 
 1) Defina o que é a força electromotriz ?
-2) Determine a expressão da força electromotriz induzida na espira e indique o sentido da corrente induzida.
+2) Determine a expressão da força electromotriz induzida na espira e indique o sentido da corrente induzida. Assuma que a força electromotriz só exite durante 1s. 
 3) Sabendo que a diferença de potencial medida pelo voltímetro é 5 uV, calcule o valor de **B0** .
 
 
