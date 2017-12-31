@@ -43,8 +43,8 @@ Utilizou-se a mesma espira, porém modificou-se forma da mesma. A espira alterad
 
 Suponha agora que a bobina está parcialmente preenchida com um núcleo de material ferromagnético de raio *r* e permeabilidade magnética **_u_** (A bobina está enrolada num cilindro). 
 
-) Qual é a definição de coeficiente de auto-indução?
-) Qual é a definição de coeficiente de auto-indução mútuo?
+) Qual é a definição de coeficiente de auto-indução? e a definição de coeficiente de auto-indução mútuo?
+
 ) Determine o coeficiente de auto-indução da bobina. 
 
 
