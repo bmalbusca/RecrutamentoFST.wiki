@@ -1,10 +1,12 @@
 # 2ª Tarefa de Recrutamento
 
+### Intro
 
-## intro
 
-**Parabéns, por teres concluído a primeira tarefa de recrutamento!** 
-As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te aquilo necessitas para compreender uma máquina eléctrica  e além disso, 
+**Parabéns, por teres concluído a primeira tarefa de recrutamento!**
+
+ 
+As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te aquilo que necessitas para compreender uma máquina eléctrica.
 
 
 
