@@ -15,14 +15,15 @@ As seguintes tarefas serão exercícios teóricos com o fundamento de ensinar-te
 5. Sistema equivalente de Motor Síncrono.
 6. Bobinagem e caracterização da máquina.
 
-As tarefas requerem algum estudo! São extremamente dificeis para quem está ver pela priemira vez!
+As tarefas requerem algum estudo! São extremamente difíceis para quem está ver pela primeira vez!
 
 
 ### Objectivo 
 
 Abordar o tema de campo magnético variável e o conveito de gerador de corrente alternada.
 
-
+2ª Tarefa de Recrutamento
+===================
 
 
 
