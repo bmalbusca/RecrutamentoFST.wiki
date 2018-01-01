@@ -42,18 +42,19 @@ Modificou-se forma da espira para algo apróximado a um círculo. A espira alter
 
 Suponha que a bobina está parcialmente preenchida com um núcleo de material ferromagnético de raio *r* e permeabilidade magnética **_u_** (A bobina está enrolada num cilindro ). 
 
+
 **_5 )_ Qual é a definição de coeficiente de auto-indução? e a definição de coeficiente de auto-indução mútuo?**
 
 **_6 )_ Determine o coeficiente de auto-indução da bobina.** 
 
 Colocou-se a bobina a rodar sem o núcleo (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e a **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
 
-**_5 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
+**_7 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
 
 
 Considere o modelo analizado anteriormente, mas agora com três bobinas em rotação com ângulo de 2pi/3 entre elas. 
 
-**_6 )_  Escreva as equações das tensões aos terminais de cada bobina. Determine o somatório das tensões aos terminais das bobinas.**
+**_8 )_  Escreva as equações das tensões aos terminais de cada bobina. Determine o somatório das tensões aos terminais das bobinas.**
 
 
 
