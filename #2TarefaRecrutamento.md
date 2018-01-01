@@ -35,7 +35,11 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
 **_3 )_ Sabendo que a diferença de potencial medida pelo voltímetro é 5 uV, calcule o valor de **B0** .**
 
-Utilizou-se a mesma espira, porém modificou-se forma da mesma. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjuto de espiras) de raio *r* , comprimento L >> *r* e densidade de espiras *n*.
+Modificou-se forma da espira para algo apróximado a um círculo. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjuto de espiras) de raio *r* , comprimento L >> *r* e densidade de espiras *n*.
+Colocou-se a bobina a rodar (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e a **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
+
+**_4 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
+ 
 
 
 
