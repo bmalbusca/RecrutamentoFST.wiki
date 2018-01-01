@@ -39,9 +39,10 @@ Modificou-se forma da espira para algo apróximado a um círculo. A espira alter
 Colocou-se a bobina a rodar (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e a **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
 
 **_4 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
- 
 
 
+Considere o modelo analizado anteriormente, mas agora com três bobinas em rotação com ângulo de 2pi/3 entre elas. 
+_5 )_
 
 ) Determine o campo magnético no interior da bobina se esta for percorrida por uma corrente I.
 
