@@ -57,7 +57,9 @@ Considere o modelo analizado anteriormente, mas agora com três bobinas em rota�
 
 **_9 )_  Escreva as equações das tensões aos terminais de cada bobina. Determine o somatório das tensões aos terminais das bobinas.**
 
+Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Agora, fixou-se as três bobinas e meteu-se a rodar no meio a quarta bobina com uma velocidade **_w_**. 
 
+**_9 )_  Determine de forma generalizada o fluxo ligado nas bobinas fixas, tal como as tensões aos seus terminais.**
 
 
 
