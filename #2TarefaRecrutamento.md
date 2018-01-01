@@ -69,5 +69,4 @@ Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Ag
 > - Nesta tarefa, caso não tenhas notado, está presente o conceito de gerador AC e gerador trifásico síncrono.
 > - Não foram colocadas figuras com o propósito de incentivar a imaginação sobre o problema.
 > - Bibligrafia recomendada: `Plonus, Applied Electromagnetics, Ed. McGraw-Hill` , `J. Kraus, K. Carver,  Electromagnetics, Ed. McGraw-Hill`  e `Sommerfeld, Electrodynamics, Ed. Academic Press`.
-
-
+> - Se não conseguires resolver o problema, tenta desenhar o que é pedido no enunciado e simplifica-o até ao ponto de conseguires inciar algum raciocínio. Se não resultar, procura no [Google](https://www.google.pt) a teoria à volta dos elementos básicos que estão descritos no enunciado. 
