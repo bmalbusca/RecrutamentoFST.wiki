@@ -63,5 +63,10 @@ Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Ag
 
 
 
+> **Note:**
+> Sempre que possível, justifica e comenta o resultado obtido em cada umas das questões
+> teta pode ser escrito como teta = wt + teta0
+> Nesta tarefa, caso não tenhas notado, está presente o conceito de gerador AC e gerador trifásico síncrono.
+> Não foram colocadas figuras com o propósito de incentivar a imaginação sobre o problema.
 
 
