@@ -48,7 +48,7 @@ Suponha que a bobina está parcialmente preenchida com um núcleo de material fe
 
 **_7 )_ Determine o coeficiente de auto-indução da bobina.** 
 
-Colocou-se a bobina a rodar sem o núcleo (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e a **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
+Colocou-se a bobina a rodar sem o núcleo (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e  **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
 
 **_8 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
 
