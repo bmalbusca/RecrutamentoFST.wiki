@@ -35,6 +35,9 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
 **_3 )_ Sabendo que a diferença de potencial medida pelo voltímetro é 5 uV, calcule o valor de **B0** .**
 
+
+ **_4 )_ Se retirar a espira do banho num campo **B** e se esta for percorrida por uma corrente **I**, determine o campo magnético no interior da espira.**
+
 Modificou-se forma da espira para algo apróximado a um círculo. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjuto de espiras) de raio *r* , comprimento L >> *r* e densidade de espiras *n*.
 Colocou-se a bobina a rodar (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e a **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
 
@@ -42,9 +45,10 @@ Colocou-se a bobina a rodar (com uma velocidade angular **_w_**) em torno do seu
 
 
 Considere o modelo analizado anteriormente, mas agora com três bobinas em rotação com ângulo de 2pi/3 entre elas. 
-_5 )_
 
-) Determine o campo magnético no interior da bobina se esta for percorrida por uma corrente I.
+**_5 )_  Escreva as equações das tensões aos terminais de cada bobina. Determine o somatório das tensões aos terminais das bobinas.**
+
+
 
 Suponha agora que a bobina está parcialmente preenchida com um núcleo de material ferromagnético de raio *r* e permeabilidade magnética **_u_** (A bobina está enrolada num cilindro). 
 
