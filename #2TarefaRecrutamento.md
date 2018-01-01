@@ -42,7 +42,7 @@ Modificou-se forma da espira para algo apróximado a um círculo. A espira alter
 
 Suponha que a bobina está parcialmente preenchida com um núcleo de material ferromagnético de raio *r* e permeabilidade magnética **_u_** (A bobina está enrolada num cilindro ). 
 
-**_5 )_ Qual é a definição depermeabilidade magnética?**
+**_5 )_ Qual é a definição de permeabilidade magnética?**
 
 **_6 )_ Qual é a definição de coeficiente de auto-indução? e a definição de coeficiente de auto-indução mútuo?**
 
