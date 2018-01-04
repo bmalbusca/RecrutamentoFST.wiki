@@ -66,7 +66,6 @@ Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Ag
 > **Note:**
 > - Sempre que possível, justifica e comenta o resultado obtido em cada umas das questões.
 > - teta pode ser escrito como teta = wt + teta0.
-> - Na Q4 deves usar a lei de Ampere. Porém, tens que justificar o porquê..
 > - Nesta tarefa, caso não tenhas notado, está presente o conceito de gerador AC e gerador trifásico síncrono.
 > - Não foram colocadas figuras com o propósito de incentivar a [imaginação](http://www.dumpaday.com/wp-content/uploads/2012/09/nailed-it-4.jpg) sobre o problema.
 > - Bibligrafia recomendada: `Plonus, Applied Electromagnetics, Ed. McGraw-Hill` , `J. Kraus, K. Carver,  Electromagnetics, Ed. McGraw-Hill`  e `Sommerfeld, Electrodynamics, Ed. Academic Press`.
