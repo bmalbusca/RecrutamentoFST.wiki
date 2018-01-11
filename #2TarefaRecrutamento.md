@@ -63,7 +63,7 @@ Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Ag
 
 Substituí-se a última bobina (a parte rotativa da máquina)  por um íman, com uma velocidade **_w_**. 
 
-**_11 )_  Dimensione o íman para que tenha a mesma tensão aos terminais da bobina.**
+**_11 )_  Dimensione um íman (de material à sua escolha) para que tenha a mesma tensão aos terminais da bobina.**
 
 
 
