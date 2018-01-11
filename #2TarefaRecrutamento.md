@@ -61,9 +61,9 @@ Introduziu-se uma quarta bobina no modelo, exitada por uma corrente **_Ir_**. Ag
 
 **_10 )_  Determine , de forma generalizada,  o fluxo ligado nas bobinas fixas, tal como as tensões aos seus terminais.**
 
-Substituí-se a última bobina (a parte rotativa da máquina)  por um íman, com uma velocidade w. 
+Substituí-se a última bobina (a parte rotativa da máquina)  por um íman, com uma velocidade **_w_**. 
 
-**_11 )_  Dimensione o íman para que tenha a mesma tensão aos terminais da bobina. **
+**_11 )_  Dimensione o íman para que tenha a mesma tensão aos terminais da bobina.**
 
 
 
