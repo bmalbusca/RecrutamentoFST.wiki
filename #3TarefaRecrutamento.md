@@ -5,8 +5,13 @@
 
 Nesta tarefa terás que perceber o comportamento dos campos magnéticos num meio constrangido pela sua geometria. Além disso, será agregado o tema sobre sistemas trifásicos sinusoidal de modo a acelarar o processo de aprendizagem sobre o conceito de motor elétrico. 
 
+## Tarefa 1
+
+Considere a geometria (figura abaixo) cosntituida por um material com permeabilidade magnética infinita e secções S1 = S2 = 4 cm^2 e S3 = 4 cm^2. Assuma que a fase (composta por 3 bobinas com 500 voltas) tem uma resistência de 50 ohm  e está a ser injectada pela mesma uma corrente de 1.5 A.   
+
 ![](https://vectr.com/tmp/b3PDw65AU9/aceMHAArp.svg?width=640&height=640&select=aceMHAArppage0)
 
+[Revisão]
 
 **1. Calcule a tensão aos terminais da fase composta pelas 3 bobinas.**
 
