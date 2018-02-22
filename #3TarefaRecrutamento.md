@@ -3,7 +3,7 @@
 
 ### Intro
 
-Nesta tarefa terás que perceber o comportamento dos campos magnéticos num meio constrangido pela sua geometria. A
+Nesta tarefa terás que perceber o comportamento dos campos magnéticos num meio constrangido pela sua geometria. 
 
 ## Tarefa 
 
