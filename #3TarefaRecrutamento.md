@@ -7,7 +7,7 @@ Nesta tarefa terás que perceber o comportamento dos campos magnéticos num meio
 
 ## Tarefa 
 
-Considere a geometria (figura abaixo) constituída por um material com permeabilidade magnética infinita e secções S1 = S2 = 4 cm^2 e S3 = 4 cm^2 (área resultante do corte transversal da peça). Assuma que a fase (composta por 3 bobinas com 500 voltas) tem uma resistência de 50 ohm  e está a ser injectada pela mesma uma corrente de 1.5 A. 
+Considere a geometria *(figura abaixo)* constituída por um material com permeabilidade magnética infinita e secções S1 = S2 = 4 cm^2 e S3 = 4 cm^2 *(área resultante do corte transversal da peça)*. Assuma que a fase *(composta por 3 bobinas com 500 voltas)* tem uma resistência de 50 Ohm  e está a ser injectada pela mesma uma corrente de 1.5 A. 
 
 **1. Calcule a tensão aos terminais da fase composta pelas 3 bobinas.**
 
