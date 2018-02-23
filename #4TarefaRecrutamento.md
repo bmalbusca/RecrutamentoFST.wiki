@@ -2,7 +2,7 @@
 
 ### Intro
 
-O tema sobre sistemas trifásicos sinusoidal é agora introduzido após um estudo magnético *(tarefas anteriores)* com o objectivo de completar os fundamentos necessários sobre o conceito de motor elétrico. As tarefas são específicas *(excluí o sistemas DC do estudo eléctrico)*, porém dedicadas à aplicação de um motor eléctrico pela equipa [FST Lisboa](http://fst.tecnico.ulisboa.pt).
+O tema sobre sistemas trifásicos sinusoidal é agora introduzido após um estudo magnético *(tarefas anteriores)* com o objectivo de completar os fundamentos necessários sobre o conceito de motor elétrico. As tarefas são específicas *(excluí os sistemas DC do estudo eléctrico)*, porém dedicadas à aplicação de um motor eléctrico pela equipa [FST Lisboa](http://fst.tecnico.ulisboa.pt).
 
 ## Tarefa 
 
