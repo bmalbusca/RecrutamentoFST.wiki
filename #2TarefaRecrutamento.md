@@ -27,7 +27,7 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
 
 
- Para medir um campo magnético existente numa área cuja secção é um quadrado de lado *l*, colocou-se uma espira quadrada em seu redor de lado *l*. Para tal, mediu-se a tensão aos terminais da espira. Todos os lados da espira tem a mesma resitência e o campo magnético teve uma variação temporal expressa por  **B** = **B0** _t_ . 
+ Para medir um campo magnético existente numa área cuja secção é um quadrado de lado *l*, colocou-se uma espira quadrada em seu redor de lado *l*. Para tal, mediu-se a tensão aos terminais da espira. Todos os lados da espira tem a mesma resistência e o campo magnético teve uma variação temporal expressa por  **B** = **B0** _t_ . 
 
 **_1 )_ Defina o que é a força electromotriz ?**
 
@@ -38,7 +38,7 @@ Abordar o tema de campo magnético variável e o conceito de gerador de corrente
 
  **_4 )_ Se retirar a espira do banho num campo **B** e se esta for percorrida por uma corrente **I**, determine o campo magnético no interior da espira.**
 
-Modificou-se forma da espira para algo apróximado a um círculo. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjuto de espiras) de raio *r* , comprimento L >> *r* e densidade de espiras *n*.
+Modificou-se forma da espira para algo apróximado a um círculo. A espira alterada tem uma secção de raio *r* e enrolou-se, no mesmo sítio, mais *n-1* espira iguais. Considere a bobina (composta pelo conjunto de espiras) de raio *r* , comprimento L >> *r* e densidade de espiras *n*.
 
 Suponha que a bobina está parcialmente preenchida com um núcleo de material ferromagnético de raio *r* e permeabilidade magnética **_u_** (A bobina está enrolada num cilindro ). 
 
@@ -48,7 +48,7 @@ Suponha que a bobina está parcialmente preenchida com um núcleo de material fe
 
 **_7 )_ Determine o coeficiente de auto-indução da bobina.** 
 
-Colocou-se a bobina a rodar sem o núcleo (com uma velocidade angular **_w_**) em torno do seu proprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o angulo entre o plano da bobina e a direcção de **B** e  **s** a normal de stokes (vector unitário, perpendicular ao plano da bobina). 
+Colocou-se a bobina a rodar sem o núcleo (com uma velocidade angular **_w_**) em torno do seu próprio eixo, numa região com campo magnético **B** constante, perpendicular ao eixo de rotação. seja teta o ângulo entre o plano da bobina e a direcção de **B** e  **s** a normal de stokes (vetor unitário, perpendicular ao plano da bobina). 
 
 **_8 )_ Utilizando a Lei de indução (Lei de Faraday) e o teorema de stokes, determine a tensão aos terminais da bobina.**
 
