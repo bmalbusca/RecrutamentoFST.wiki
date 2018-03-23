@@ -19,7 +19,7 @@ O tema sobre sistemas trifásicos sinusoidal é agora introduzido após um estud
 
 **6. Assuma que o circuito é reduzido a um esquema em estrela (sem neutro) composto unicamente por bobinas. Escreva a influência das bobinas no circuito, bem como a equivalência do ponto de vista eléctrico.**
 
-**7. Desenhe o diagrama fasorial de um sistema em triângulo-Paralelo (impedâncias em Paralelo).E explique as vantagem face a uma esquema Estrela-Série (2 impedâncias em Série).**
+**7. Desenhe o diagrama fasorial de um sistema em triângulo-Paralelo (impedâncias em Paralelo) e explique as vantagem face a um esquema Estrela-Série (2 impedâncias em Série).**
 
 
 
