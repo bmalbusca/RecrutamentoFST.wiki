@@ -15,7 +15,7 @@ O tema sobre sistemas trifásicos sinusoidal é agora introduzido após um estud
 
 **4. Escreva as correntes em todos os ramos do circuito anterior utilizando componentes simétricas.**
 
-**5. Utilize a soma geométrica de vectores (módulo) em coordenadas polares  para aproximar a corrente neutra do sistema e compare com o resultado anterior**
+**5. Utilize a soma geométrica de vectores (módulo) em coordenadas polares  para aproximar a corrente neutra do sistema e compare com o resultado anterior.**
 
 
 
