@@ -33,6 +33,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 ## Análise no Tempo
 
 *5. Faça um estudo "Parametric" e outro "Time-Dependent" com a mesma geometria inicial (e as devidas modificações para fazer os respectivos estudos). Compare os resultados ( Tempo de estudos, divergências e resultado final).*      
+-------------------------
 ### Entrega da Tarefa
 
 Envie por email ( para brunocfigueiredo@tecnico.ulisboa.pt ) um PDF com "prints" dos gráficos e as respectivas legendas *(por baixo das imagens no PDF)* a justificar, de forma resumida, os mesmos visando a questões correspondentes na tarefa proposta. 
