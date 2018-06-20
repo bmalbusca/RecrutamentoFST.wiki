@@ -24,7 +24,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 > -  O material a ser estudado trata-se de uma liga homorfa Fe3.2wt%Si: [FeCl2/[Py1,4]TfO ](http://pubs.rsc.org/en/content/articlehtml/2014/cp/c4cp00613e)
 > - Para recolherem informação da curva BH/HB podem usar [GetData](http://getdata-graph-digitizer.com)
 > - Utilize a App criada pelo COMSOL de modo a facilitar a inserção das tabelas : [Tutorial](https://www.comsol.com/blogs/model-magnetic-materials-in-the-frequency-domain-with-an-app/) e [Calculadora](https://www.comsol.com/model/effective-nonlinear-magnetic-curves-calculator-30941)
-> - Para os mais [interessados](https://gph.is/Yo8Ryn) no assunto sobre Curvas BH/HB: https://www.comsol.com/model/external-material-ac-dc-module-general-hb-bh-relation-32321 **e** https://www.comsol.com/model/comparison-of-effective-h-b-b-h-curve-with-linear-and-nonlinear-material-models-33981 
+> - Para os mais [interessados](https://media.giphy.com/media/a5viI92PAF89q/giphy.gif) no assunto sobre Curvas BH/HB: https://www.comsol.com/model/external-material-ac-dc-module-general-hb-bh-relation-32321 **e** https://www.comsol.com/model/comparison-of-effective-h-b-b-h-curve-with-linear-and-nonlinear-material-models-33981 
   
 *4. Faça o estudo de 1/2 e 1/4 da geometria inicial. Compare os resultados. (Só será possível fazer os estudos caso haja simetria!)*
 > *Tips*
