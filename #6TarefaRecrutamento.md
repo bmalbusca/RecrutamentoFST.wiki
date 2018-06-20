@@ -15,7 +15,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
     
     1.2 "Form Union" 
 
-*2. Compare o resultado dos estudos feitos no exercício anterior com as geometrias criadas através de "Form Assembly" e Form Union".*
+*2. Compare o resultado do exercício anterior com geometrias criadas através de "Form Assembly" e Form Union".*
 
 
 *3. Introduza um nova curva BH (caracteristica do material) nos dominios que correspondem  à parte "ativa" da geometria.*
