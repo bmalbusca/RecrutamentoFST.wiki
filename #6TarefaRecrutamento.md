@@ -26,7 +26,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 > - Para os mais [interessados](https://gph.is/Yo8Ryn) no assunto sobre Curvas BH/HB: https://www.comsol.com/model/external-material-ac-dc-module-general-hb-bh-relation-32321 **e** https://www.comsol.com/model/comparison-of-effective-h-b-b-h-curve-with-linear-and-nonlinear-material-models-33981 
   
 *4. Faça o estudo de 1/2 e 1/4 da geometria inicial. Compare os resultados. (Só será possível fazer os estudos caso haja simetria!)
-> **Tip**
+> *Tips*
 > - https://www.comsol.com/support/knowledgebase/1038/
 > - https://www.comsol.com/blogs/exploiting-symmetry-simplify-magnetic-field-modeling/
 
