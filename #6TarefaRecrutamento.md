@@ -18,7 +18,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 *2. Compare o resultado do exercício anterior com geometrias criadas através de "Form Assembly" e Form Union".*
 
 
-*3. Introduza um nova curva BH (caracteristica do material) nos dominios que correspondem  à parte "ativa" da geometria.*
+*3. Introduza um nova curva BH (característica do material) nos domínios que correspondem  à parte "activa" da geometria.*
 > **Note:**
 > -  O material a ser estudado trata-se de uma liga homorfa Fe3.2wt%Si: [FeCl2/[Py1,4]TfO ](http://pubs.rsc.org/en/content/articlehtml/2014/cp/c4cp00613e)
 > - Para recolherem informação da curva BH/HB podem usar [GetData](http://getdata-graph-digitizer.com)
@@ -32,7 +32,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 
 ## Análise no Tempo
 
-*5. Faça um estudo "Parametric" e outro "Time-Dependent" com a mesma geometrica inicial (e as devidas modificações para fazer os respectivos estudos). Compare os resultados ( Tempo de estudos, divergências, resultado final).*      
+*5. Faça um estudo "Parametric" e outro "Time-Dependent" com a mesma geometria inicial (e as devidas modificações para fazer os respectivos estudos). Compare os resultados ( Tempo de estudos, divergências e resultado final).*      
 ### Entrega da Tarefa
 
 Envie por email ( para brunocfigueiredo@tecnico.ulisboa.pt ) um PDF com "prints" dos gráficos e as respectivas legendas *(por baixo das imagens no PDF)* a justificar, de forma resumida, os mesmos visando a questões correspondentes na tarefa proposta. 
