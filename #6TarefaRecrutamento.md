@@ -7,6 +7,14 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 
 --------------------------------
 
-##
+## Estudo Estacionário
 
+1. Faça um estudo em estacionário (geometria sugerida) com: 
+  
+ 1.1 "Form Assembly"
+ 1.2 "Form Union" 
+
+2. Compare o resultado dos estudos feitos no exercício anterior com as geometrias criadas através de "Form Assembly" e Form Union".
+
+3.   
      
