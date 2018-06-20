@@ -24,7 +24,12 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 > - Para recolherem informação da curva BH/HB podem usar [GetData](http://getdata-graph-digitizer.com)
 > - Utilize a App criada pelo COMSOL de modo a facilitar a inserção das tabelas : [Tutorial](https://www.comsol.com/blogs/model-magnetic-materials-in-the-frequency-domain-with-an-app/) e [Calculadora](https://www.comsol.com/model/effective-nonlinear-magnetic-curves-calculator-30941)
 > - Para os mais [interessados](https://gph.is/Yo8Ryn) no assunto sobre Curvas BH/HB: https://www.comsol.com/model/external-material-ac-dc-module-general-hb-bh-relation-32321 **e** https://www.comsol.com/model/comparison-of-effective-h-b-b-h-curve-with-linear-and-nonlinear-material-models-33981 
-   
+  
+*4. Faça o estudo de 1/2 e 1/4 da geometria inicial. Compare os resultados. (Só será possível fazer os estudos caso haja simetria!)
+> **Tip**
+> - https://www.comsol.com/support/knowledgebase/1038/
+> - https://www.comsol.com/blogs/exploiting-symmetry-simplify-magnetic-field-modeling/
+
 ## Análise no Tempo
 
-*4. Faça um estudo "Parametric" e outro "Time-Dependent" com a mesma geometrica inicial (e as devidas modificações para fazer os respectivos estudos). Compare os resultados ( Tempo de estudos, divergências, resultado final).*      
+*5. Faça um estudo "Parametric" e outro "Time-Dependent" com a mesma geometrica inicial (e as devidas modificações para fazer os respectivos estudos). Compare os resultados ( Tempo de estudos, divergências, resultado final).*      
