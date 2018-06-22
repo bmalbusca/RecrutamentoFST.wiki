@@ -33,6 +33,7 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 > - https://www.comsol.com/support/knowledgebase/1038/
 > - https://www.comsol.com/blogs/advanced-visualization-techniques-in-postprocessing/
 > - https://cn.comsol.com/forum/thread/132711/how-to-simulate-only-a-quarter-part?last=2017-01-03T12:55:20Z
+> - **Para ver o plot da geometria total é necessário usarem o "2D Sector". Tem-se que adicionar no separador "Data sets" tal como está no [video](https://www.comsol.com/video/modeling-rotating-electrical-machines-in-comsol-multiphysics) do primeiro TPC**
 
 
 ## Análise no Tempo
