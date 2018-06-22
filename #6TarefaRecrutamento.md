@@ -30,6 +30,10 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
 > *Tips*
 > - https://www.comsol.com/support/knowledgebase/1038/
 > - https://www.comsol.com/blogs/exploiting-symmetry-simplify-magnetic-field-modeling/
+> - https://www.comsol.com/support/knowledgebase/1038/
+> - https://www.comsol.com/blogs/advanced-visualization-techniques-in-postprocessing/
+> - https://cn.comsol.com/forum/thread/132711/how-to-simulate-only-a-quarter-part?last=2017-01-03T12:55:20Z
+
 
 ## Análise no Tempo
 
