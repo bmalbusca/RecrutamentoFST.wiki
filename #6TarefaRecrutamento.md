@@ -16,6 +16,9 @@ O objectivo será avaliar o vosso conhecimento e a eficácia das sessões refere
     
     1.2 "Form Union" 
 
+> *Tips*
+> - https://www.comsol.com/video/form-union-form-assembly-geometry-finalization-methods
+
 *2. Compare o resultado do exercício anterior com geometrias criadas através de "Form Assembly" e Form Union".*
 
 
